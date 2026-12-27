@@ -1,5 +1,9 @@
 # Upgrading
 
+## From 3.x to 4.x
+
+- No API changes, this release drops support for Laravel `^11.0` as per [Laravel's official support policy](https://laravel.com/docs/master/releases#support-policy)
+
 ## From 2.x to 3.x
 
 - Run the following command to fetch the latest package version: `composer require f9webltd/laravel-deletable:^3.0`
