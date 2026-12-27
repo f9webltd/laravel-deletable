@@ -13,11 +13,11 @@ Gracefully handle deletion restrictions on your [Eloquent models](https://larave
 ## Requirements
 
 * PHP `^8.2`
-* Laravel `^11.0` / `^12.0` / `^13.0`
+* Laravel `^12.0` / `^13.0`
 
 The package supports actively supported Laravel releases as per the official [Laravel Support Policy](https://laravel.com/docs/master/releases#support-policy).
 
-For legacy support (older Laravel and PHP versions) use [1.0.6](https://github.com/f9webltd/laravel-deletable/tree/1.0.6) or [2.1.0](https://github.com/f9webltd/laravel-deletable/tree/2.1.0).
+For legacy support (older Laravel and PHP versions) use [1.0.6](https://github.com/f9webltd/laravel-deletable/tree/1.0.6), [2.1.0](https://github.com/f9webltd/laravel-deletable/tree/2.1.0) or [3.0.0](https://github.com/f9webltd/laravel-deletable/tree/3.0.0).
 
 ## Installation
 
